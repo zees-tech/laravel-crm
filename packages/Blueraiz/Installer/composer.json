@@ -1,0 +1,26 @@
+{
+    "name": "blueraiz/laravel-installer",
+    "license": "MIT",
+    "description": "Installer package",
+    "authors": [
+        {
+            "name": "blueraiz",
+            "email": "support@blueraiz.com"
+        }
+    ],
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "Blueraiz\\Installer\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Blueraiz\\Installer\\Providers\\InstallerServiceProvider"
+            ],
+            "aliases": {}
+        }
+    },
+    "minimum-stability": "dev"
+}

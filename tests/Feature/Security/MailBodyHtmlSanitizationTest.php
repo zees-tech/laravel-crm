@@ -1,7 +1,7 @@
 <?php
 
+use Blueraiz\Email\Models\Email;
 use Illuminate\Foundation\Testing\DatabaseTransactions;
-use Webkul\Email\Models\Email;
 
 /**
  * Stored HTML injection through the mail compose body.
@@ -82,10 +82,10 @@ it('strips injected markup when a draft body is edited', function () {
 
 it('keeps the formatting a composed mail legitimately uses', function () {
     $body = '<p><strong>Hello</strong> <em>there</em>, <span style="color:#e03e2d;">see</span> '
-        .'<a href="https://krayincrm.com" target="_blank">our site</a>.</p>'
+        .'<a href="https://blueraiz.com" target="_blank">our site</a>.</p>'
         .'<ul><li>One</li></ul>'
         .'<table><tbody><tr><td>Cell</td></tr></tbody></table>'
-        .'<p><img src="https://krayincrm.com/logo.png" alt="logo"></p>';
+        .'<p><img src="https://blueraiz.com/logo.png" alt="logo"></p>';
 
     test()->actingAs(getDefaultAdmin(), 'user')
         ->post(route('admin.mail.store'), [
@@ -101,14 +101,14 @@ it('keeps the formatting a composed mail legitimately uses', function () {
     expect($reply)->toContain('<strong>Hello</strong>')
         ->toContain('<em>there</em>')
         ->toContain('color:#e03e2d;')
-        ->toContain('href="https://krayincrm.com"')
+        ->toContain('href="https://blueraiz.com"')
         ->toContain('<li>One</li>')
         ->toContain('<td>Cell</td>')
-        ->toContain('src="https://krayincrm.com/logo.png"');
+        ->toContain('src="https://blueraiz.com/logo.png"');
 });
 
 it('renders mail bodies through the mail sanitizing profile', function (string $view) {
-    expect(file_get_contents(base_path("packages/Webkul/Admin/src/Resources/views/mail/{$view}.blade.php")))
+    expect(file_get_contents(base_path("packages/Blueraiz/Admin/src/Resources/views/mail/{$view}.blade.php")))
         ->toContain('v-safe-html:mail=')
         ->not->toMatch('/v-safe-html="(email\.reply|truncatedReply)/');
 })->with(['view', 'index']);

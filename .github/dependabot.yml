@@ -30,7 +30,7 @@ updates:
 
   # Admin package npm dependencies
   - package-ecosystem: npm
-    directory: /packages/Webkul/Admin
+    directory: /packages/Blueraiz/Admin
     schedule:
       interval: weekly
       day: monday

@@ -1,17 +1,17 @@
 <?php
 
+use Blueraiz\Contact\Models\Person;
+use Blueraiz\DataTransfer\Helpers\Import;
+use Blueraiz\DataTransfer\Models\Import as ImportModel;
 use Illuminate\Foundation\Testing\DatabaseTransactions;
 use Illuminate\Http\UploadedFile;
 use Illuminate\Support\Facades\File;
 use Illuminate\Support\Facades\Storage;
-use Webkul\Contact\Models\Person;
-use Webkul\DataTransfer\Helpers\Import;
-use Webkul\DataTransfer\Models\Import as ImportModel;
 
 uses(DatabaseTransactions::class);
 
 beforeEach(function () {
-    $this->diskRoot = sys_get_temp_dir().'/krayin-person-import-'.bin2hex(random_bytes(8));
+    $this->diskRoot = sys_get_temp_dir().'/blueraiz-person-import-'.bin2hex(random_bytes(8));
 
     config(['filesystems.disks.local.root' => $this->diskRoot.'/app']);
 

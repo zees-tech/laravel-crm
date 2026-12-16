@@ -4,6 +4,10 @@ This changelog consists of the bug & security fixes and new features being inclu
 
 ## **v2.2.9 (Upcoming)**
 
+* [feature] Rebranded Krayin CRM as Blueraiz CRM: the code moved from the `Webkul\` to the `Blueraiz\` namespace under `packages/Blueraiz`, the console commands are now `blueraiz-crm:install` and `blueraiz-crm:version`, and a migration moves stored class names to the new namespace.
+
+* [security] Stopped sending the administrator's name and email to a remote server after installation and on every admin page load.
+
 * #2798[fixed] Fixed the dashboard open leads by stages chart including leads from other pipelines when a pipeline is selected.
 
 * #2771[fixed] Fixed the city missing from the billing and shipping addresses on quote PDFs.

@@ -1,11 +1,11 @@
 <?php
 
+use Blueraiz\Contact\Models\Person;
+use Blueraiz\Product\Models\Product;
+use Blueraiz\Quote\Models\Quote;
+use Blueraiz\User\Models\Role;
+use Blueraiz\User\Models\User;
 use Illuminate\Foundation\Testing\DatabaseTransactions;
-use Webkul\Contact\Models\Person;
-use Webkul\Product\Models\Product;
-use Webkul\Quote\Models\Quote;
-use Webkul\User\Models\Role;
-use Webkul\User\Models\User;
 
 uses(DatabaseTransactions::class);
 

@@ -1,8 +1,8 @@
 <?php
 
+use Blueraiz\WebForm\Models\WebForm;
+use Blueraiz\WebForm\Providers\WebFormServiceProvider;
 use Illuminate\Foundation\Testing\DatabaseTransactions;
-use Webkul\WebForm\Models\WebForm;
-use Webkul\WebForm\Providers\WebFormServiceProvider;
 
 /**
  * Only the `#v-web-form-template` block is compiled by Vue. The same value also reaches the

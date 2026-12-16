@@ -1,0 +1,28 @@
+{
+    "name": "blueraiz/laravel-tag",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Jitendra Singh",
+            "email": "jitendra@webkul.com"
+        }
+    ],
+    "require": {
+        "blueraiz/laravel-core": "^1.0",
+        "blueraiz/laravel-user": "^1.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Blueraiz\\Tag\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Blueraiz\\Tag\\Providers\\TagServiceProvider"
+            ],
+            "aliases": {}
+        }
+    },
+    "minimum-stability": "dev"
+}

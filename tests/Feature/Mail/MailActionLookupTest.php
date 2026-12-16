@@ -1,8 +1,8 @@
 <?php
 
+use Blueraiz\Admin\DataGrids\Mail\EmailDataGrid;
 use Illuminate\Foundation\Testing\DatabaseTransactions;
 use Illuminate\Http\Request;
-use Webkul\Admin\DataGrids\Mail\EmailDataGrid;
 
 uses(DatabaseTransactions::class);
 

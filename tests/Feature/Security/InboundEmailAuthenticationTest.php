@@ -1,7 +1,7 @@
 <?php
 
+use Blueraiz\Email\InboundEmailProcessor\Contracts\InboundEmailProcessor;
 use Illuminate\Support\Facades\RateLimiter;
-use Webkul\Email\InboundEmailProcessor\Contracts\InboundEmailProcessor;
 
 /**
  * The inbound parse endpoint is reachable without a session: the route drops the `user`
@@ -132,7 +132,7 @@ it('accepts the token as basic auth, which is what SendGrid allows in the URL', 
     config(['mail-receiver.inbound_token' => 'the-configured-token']);
 
     $response = test()->withHeaders([
-        'Authorization' => 'Basic '.base64_encode('krayin:the-configured-token'),
+        'Authorization' => 'Basic '.base64_encode('blueraiz:the-configured-token'),
     ])->post(inboundParseUrl(), ['email' => forgedEmail()]);
 
     expect($response->getStatusCode())->toBe(200);

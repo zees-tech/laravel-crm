@@ -1,18 +1,18 @@
 <?php
 
+use Blueraiz\Admin\DataGrids\Lead\LeadDataGrid;
+use Blueraiz\Attribute\Models\AttributeValue;
+use Blueraiz\Contact\Models\Person;
+use Blueraiz\Email\Models\Email;
+use Blueraiz\Lead\Models\Lead;
+use Blueraiz\Lead\Models\Product as LeadProduct;
+use Blueraiz\Product\Models\Product;
+use Blueraiz\Quote\Models\Quote;
+use Blueraiz\Tag\Models\Tag;
+use Blueraiz\User\Models\Role;
+use Blueraiz\User\Models\User;
 use Illuminate\Foundation\Testing\DatabaseTransactions;
 use Illuminate\Support\Facades\Crypt;
-use Webkul\Admin\DataGrids\Lead\LeadDataGrid;
-use Webkul\Attribute\Models\AttributeValue;
-use Webkul\Contact\Models\Person;
-use Webkul\Email\Models\Email;
-use Webkul\Lead\Models\Lead;
-use Webkul\Lead\Models\Product as LeadProduct;
-use Webkul\Product\Models\Product;
-use Webkul\Quote\Models\Quote;
-use Webkul\Tag\Models\Tag;
-use Webkul\User\Models\Role;
-use Webkul\User\Models\User;
 
 /**
  * The Quote module enforces its data scope on `edit`, `update`, `destroy` and `print`, but two read

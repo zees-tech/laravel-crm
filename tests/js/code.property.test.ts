@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fc from 'fast-check';
-import { CODE_MAX_LENGTH, slugify } from '../../packages/Webkul/Admin/src/Resources/assets/js/utils/code.js';
+import { CODE_MAX_LENGTH, slugify } from '../../packages/Blueraiz/Admin/src/Resources/assets/js/utils/code.js';
 
 const ALLOWED: RegExp = /^[\wء-ي一-龥㐂-퟿-舘ぁ-゠゠-ㇿ-]*$/u;
 

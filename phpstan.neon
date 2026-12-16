@@ -14,7 +14,7 @@ parameters:
         # Publishable config template, copied into config/ by vendor:publish, where env() is expected.
         -
             identifier: larastan.noEnvCallsOutsideOfConfig
-            path: packages/Webkul/Core/src/Config/cors.php
+            path: packages/Blueraiz/Core/src/Config/cors.php
 
     bootstrapFiles:
         - vendor/autoload.php
@@ -25,4 +25,4 @@ parameters:
             - storage
             - bootstrap/cache
             # Unused legacy base class; its astrotomic/laravel-translatable dependency is not installed.
-            - packages/Webkul/Core/src/Eloquent/TranslatableModel.php
+            - packages/Blueraiz/Core/src/Eloquent/TranslatableModel.php

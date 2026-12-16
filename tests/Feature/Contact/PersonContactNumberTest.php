@@ -1,7 +1,7 @@
 <?php
 
+use Blueraiz\Contact\Repositories\PersonRepository;
 use Illuminate\Foundation\Testing\DatabaseTransactions;
-use Webkul\Contact\Repositories\PersonRepository;
 
 uses(DatabaseTransactions::class);
 

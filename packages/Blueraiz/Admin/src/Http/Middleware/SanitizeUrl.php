@@ -1,0 +1,50 @@
+<?php
+
+namespace Blueraiz\Admin\Http\Middleware;
+
+use Blueraiz\Email\Enums\SupportedFolderEnum;
+use Closure;
+use Illuminate\Http\Request;
+use Illuminate\Support\Str;
+
+class SanitizeUrl
+{
+    /**
+     * Handle an incoming request.
+     *
+     * @param  Request  $request
+     * @return mixed
+     */
+    public function handle($request, Closure $next)
+    {
+        $route = $request->route('route');
+
+        if (is_null($route)) {
+            return $next($request);
+        }
+
+        $sanitizedRoute = Str::of($route)->ascii()->lower()->replaceMatches('/[^a-z0-9_-]/', '')->__toString();
+
+        $request->route()->setParameter('route', $sanitizedRoute);
+
+        /**
+         * Whitelist acceptable route values to prevent unexpected input
+         */
+        $allowedRoutes = [
+            SupportedFolderEnum::INBOX->value,
+            SupportedFolderEnum::IMPORTANT->value,
+            SupportedFolderEnum::STARRED->value,
+            SupportedFolderEnum::DRAFT->value,
+            SupportedFolderEnum::OUTBOX->value,
+            SupportedFolderEnum::SENT->value,
+            SupportedFolderEnum::SPAM->value,
+            SupportedFolderEnum::TRASH->value,
+        ];
+
+        if (! in_array($route, $allowedRoutes, true)) {
+            abort(401, trans('admin::app.mail.invalid-route'));
+        }
+
+        return $next($request);
+    }
+}

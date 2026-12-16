@@ -1,9 +1,9 @@
 <?php
 
+use Blueraiz\User\Models\Role;
+use Blueraiz\User\Models\User;
 use Illuminate\Foundation\Testing\DatabaseTransactions;
 use Illuminate\Support\Facades\Hash;
-use Webkul\User\Models\Role;
-use Webkul\User\Models\User;
 
 uses(DatabaseTransactions::class);
 

@@ -1,8 +1,8 @@
 <?php
 
+use Blueraiz\Email\Models\Email;
+use Blueraiz\Email\Repositories\EmailRepository;
 use Illuminate\Foundation\Testing\DatabaseTransactions;
-use Webkul\Email\Models\Email;
-use Webkul\Email\Repositories\EmailRepository;
 
 /**
  * The mail list only shows root emails and the thread view only renders the root's direct

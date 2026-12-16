@@ -1,7 +1,7 @@
 <?php
 
+use Blueraiz\Email\Models\Email;
 use Illuminate\Foundation\Testing\DatabaseTransactions;
-use Webkul\Email\Models\Email;
 
 /**
  * Code injection through the mail folder.

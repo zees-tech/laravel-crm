@@ -1,10 +1,10 @@
 <?php
 
+use Blueraiz\Contact\Models\Person;
+use Blueraiz\Contact\Repositories\PersonRepository;
+use Blueraiz\WebForm\Models\WebForm;
+use Blueraiz\WebForm\Models\WebFormAttribute;
 use Illuminate\Foundation\Testing\DatabaseTransactions;
-use Webkul\Contact\Models\Person;
-use Webkul\Contact\Repositories\PersonRepository;
-use Webkul\WebForm\Models\WebForm;
-use Webkul\WebForm\Models\WebFormAttribute;
 
 /**
  * A web form submission is attached to an existing person when its email belongs to them. The

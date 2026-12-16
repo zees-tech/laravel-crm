@@ -1,9 +1,9 @@
 <?php
 
+use Blueraiz\Admin\Http\Requests\LeadForm;
+use Blueraiz\Attribute\Repositories\AttributeRepository;
+use Blueraiz\Attribute\Repositories\AttributeValueRepository;
 use Illuminate\Support\Facades\Validator;
-use Webkul\Admin\Http\Requests\LeadForm;
-use Webkul\Attribute\Repositories\AttributeRepository;
-use Webkul\Attribute\Repositories\AttributeValueRepository;
 
 /**
  * A product row that arrives without a `product_id` key used to pass LeadForm validation

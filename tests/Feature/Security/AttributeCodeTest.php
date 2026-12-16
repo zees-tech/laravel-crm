@@ -1,11 +1,11 @@
 <?php
 
+use Blueraiz\Attribute\Models\Attribute;
+use Blueraiz\Attribute\Models\AttributeValue;
+use Blueraiz\Contact\Models\Person;
+use Blueraiz\User\Models\Role;
+use Blueraiz\User\Models\User;
 use Illuminate\Foundation\Testing\DatabaseTransactions;
-use Webkul\Attribute\Models\Attribute;
-use Webkul\Attribute\Models\AttributeValue;
-use Webkul\Contact\Models\Person;
-use Webkul\User\Models\Role;
-use Webkul\User\Models\User;
 
 /**
  * Attribute codes, and the uniqueness checks built on them.

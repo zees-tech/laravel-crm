@@ -1,10 +1,10 @@
 <?php
 
+use Blueraiz\Admin\Helpers\Reporting\Lead;
+use Blueraiz\Lead\Repositories\LeadRepository;
 use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Support\Carbon;
 use Illuminate\Support\Facades\DB;
-use Webkul\Admin\Helpers\Reporting\Lead;
-use Webkul\Lead\Repositories\LeadRepository;
 
 it('only reports open stages from the selected pipeline and date range', function () {
     config(['database.connections.reporting_test' => [

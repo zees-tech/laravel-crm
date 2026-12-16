@@ -2,28 +2,28 @@
 
 use App\Providers\AppServiceProvider;
 use Barryvdh\DomPDF\ServiceProvider;
+use Blueraiz\Activity\Providers\ActivityServiceProvider;
+use Blueraiz\Admin\Providers\AdminServiceProvider;
+use Blueraiz\Attribute\Providers\AttributeServiceProvider;
+use Blueraiz\Automation\Providers\WorkflowServiceProvider;
+use Blueraiz\Contact\Providers\ContactServiceProvider;
+use Blueraiz\Core\Providers\CoreServiceProvider;
+use Blueraiz\DataGrid\Providers\DataGridServiceProvider;
+use Blueraiz\DataTransfer\Providers\DataTransferServiceProvider;
+use Blueraiz\Email\Providers\EmailServiceProvider;
+use Blueraiz\EmailTemplate\Providers\EmailTemplateServiceProvider;
+use Blueraiz\GoogleContact\Providers\GoogleContactServiceProvider;
+use Blueraiz\Installer\Providers\InstallerServiceProvider;
+use Blueraiz\Lead\Providers\LeadServiceProvider;
+use Blueraiz\Marketing\Providers\MarketingServiceProvider;
+use Blueraiz\Product\Providers\ProductServiceProvider;
+use Blueraiz\Quote\Providers\QuoteServiceProvider;
+use Blueraiz\Tag\Providers\TagServiceProvider;
+use Blueraiz\User\Providers\UserServiceProvider;
+use Blueraiz\Warehouse\Providers\WarehouseServiceProvider;
+use Blueraiz\WebForm\Providers\WebFormServiceProvider;
 use Konekt\Concord\ConcordServiceProvider;
 use Prettus\Repository\Providers\RepositoryServiceProvider;
-use Webkul\Activity\Providers\ActivityServiceProvider;
-use Webkul\Admin\Providers\AdminServiceProvider;
-use Webkul\Attribute\Providers\AttributeServiceProvider;
-use Webkul\Automation\Providers\WorkflowServiceProvider;
-use Webkul\Contact\Providers\ContactServiceProvider;
-use Webkul\Core\Providers\CoreServiceProvider;
-use Webkul\DataGrid\Providers\DataGridServiceProvider;
-use Webkul\DataTransfer\Providers\DataTransferServiceProvider;
-use Webkul\Email\Providers\EmailServiceProvider;
-use Webkul\EmailTemplate\Providers\EmailTemplateServiceProvider;
-use Webkul\GoogleContact\Providers\GoogleContactServiceProvider;
-use Webkul\Installer\Providers\InstallerServiceProvider;
-use Webkul\Lead\Providers\LeadServiceProvider;
-use Webkul\Marketing\Providers\MarketingServiceProvider;
-use Webkul\Product\Providers\ProductServiceProvider;
-use Webkul\Quote\Providers\QuoteServiceProvider;
-use Webkul\Tag\Providers\TagServiceProvider;
-use Webkul\User\Providers\UserServiceProvider;
-use Webkul\Warehouse\Providers\WarehouseServiceProvider;
-use Webkul\WebForm\Providers\WebFormServiceProvider;
 
 return [
     /*
@@ -39,7 +39,7 @@ return [
     AppServiceProvider::class,
 
     /*
-     * Webkul Service Providers...
+     * Blueraiz Service Providers...
      */
     ActivityServiceProvider::class,
     AdminServiceProvider::class,

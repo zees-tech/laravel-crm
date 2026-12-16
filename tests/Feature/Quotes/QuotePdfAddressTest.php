@@ -1,8 +1,8 @@
 <?php
 
+use Blueraiz\Contact\Models\Person;
+use Blueraiz\Quote\Models\Quote;
 use Illuminate\Foundation\Testing\DatabaseTransactions;
-use Webkul\Contact\Models\Person;
-use Webkul\Quote\Models\Quote;
 
 uses(DatabaseTransactions::class);
 

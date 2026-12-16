@@ -1,8 +1,8 @@
 <?php
 
+use Blueraiz\Core\Traits\Sanitizer;
 use Illuminate\Http\UploadedFile;
 use Illuminate\Support\Facades\Storage;
-use Webkul\Core\Traits\Sanitizer;
 
 /**
  * Stored XSS via the SVG sanitizer being skipped for a mis-named upload.

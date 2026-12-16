@@ -1,156 +1,99 @@
 <p align="center">
-    <a href="https://krayincrm.com">
-        <picture>
-            <source media="(prefers-color-scheme: dark)" height="100" srcset="packages/Webkul/Admin/src/Resources/assets/images/dark-logo.svg">
-            <source media="(prefers-color-scheme: light)" height="100" srcset="packages/Webkul/Admin/src/Resources/assets/images/logo.svg">
-            <img alt="Krayin CRM" height="100" src="packages/Webkul/Admin/src/Resources/assets/images/logo.svg">
-        </picture>
-    </a>
+    <picture>
+        <source media="(prefers-color-scheme: dark)" height="100" srcset="packages/Blueraiz/Admin/src/Resources/assets/images/dark-logo.svg">
+        <source media="(prefers-color-scheme: light)" height="100" srcset="packages/Blueraiz/Admin/src/Resources/assets/images/logo.svg">
+        <img alt="Blueraiz CRM" height="100" src="packages/Blueraiz/Admin/src/Resources/assets/images/logo.svg">
+    </picture>
 </p>
 
-<p align="center">
-<a href="https://packagist.org/packages/krayin/laravel-crm"><img src="https://poser.pugx.org/krayin/laravel-crm/d/total.svg" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/krayin/laravel-crm"><img src="https://poser.pugx.org/krayin/laravel-crm/v/stable.svg" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/krayin/laravel-crm"><img src="https://poser.pugx.org/krayin/laravel-crm/license.svg" alt="License"></a>
-</p>
+# Blueraiz CRM
 
-<p align="center">
-<a href="https://sonarcloud.io/summary/new_code?id=krayin_laravel-crm"><img src="https://sonarcloud.io/api/project_badges/measure?project=krayin_laravel-crm&metric=alert_status" alt="Quality Gate Status"></a>
-<a href="https://scorecard.dev/viewer/?uri=github.com/krayin/laravel-crm"><img src="https://api.scorecard.dev/projects/github.com/krayin/laravel-crm/badge" alt="OpenSSF Scorecard"></a>
-</p>
+Blueraiz CRM is a Laravel CRM for managing the whole customer lifecycle: leads and pipelines,
+contacts and organizations, activities, quotes, products, email, web forms and automation.
 
-![enter image description here](https://raw.githubusercontent.com/krayin/temp-media/master/dashboard.png)
+It is based on [Krayin CRM](https://github.com/krayin/laravel-crm) by Webkul, released under the
+MIT license. See [Credits](#credits).
 
-## Topics
+## Contents
 
-1. [Introduction](#introduction)
-2. [Documentation](#documentation)
-3. [Requirements](#requirements)
-4. [Installation & Configuration](#installation-and-configuration)
-4. [Docker Installation](https://devdocs.krayincrm.com/2.0/introduction/docker.html)
-5. [Krayin Cloud System](#krayin-cloud-hosting)
-6. [License](#license)
-7. [Security Vulnerabilities](#security-vulnerabilities)
+1. [Requirements](#requirements)
+2. [Installation](#installation)
+3. [Configuration](#configuration)
+4. [Development](#development)
+5. [Upgrading from Krayin](#upgrading-from-krayin)
+6. [Credits](#credits)
+7. [License](#license)
+8. [Security vulnerabilities](#security-vulnerabilities)
 
-### Introduction
+## Requirements
 
-[Krayin CRM](https://krayincrm.com) is a hand tailored CRM framework built on some of the hottest opensource technologies
-such as [Laravel](https://laravel.com) (a [PHP](https://secure.php.net/) framework) and [Vue.js](https://vuejs.org)
-a progressive Javascript framework.
+- **Server**: Apache 2 or NGINX
+- **RAM**: 3 GB or more
+- **PHP**: 8.3 or higher
+- **Composer**: 2.5 or higher
+- **MySQL**: 8.0.32 or higher, or **MariaDB**: 11.4 LTS or higher (11.8 LTS recommended)
 
-**Free & Opensource Laravel CRM solution for SMEs and Enterprises for complete customer lifecycle management.**
+## Installation
 
-**Read our documentation: [Krayin CRM Docs](https://devdocs.krayincrm.com/)**
-
-**We also have a forum for any type of concerns, feature requests, or discussions. Please visit: [Krayin CRM Forums](https://forums.krayincrm.com/)**
-
-# Visit our live [Demo](https://demo.krayincrm.com)
-
-<a href="javascript:void();">
-    <img class="flag-img" src="https://raw.githubusercontent.com/krayin/temp-media/master/visit-our-live-demo.png" alt="Chinese" width="100%">
-</a>
-
-It packs in lots of features that will allow your E-Commerce business to scale in no time:
-
--   Descriptive and Simple Admin Panel.
--   Admin Dashboard.
--   Custom Attributes.
--   Built on Modular Approach.
--   Email parsing via Sendgrid.
--   Check out [these features and more](https://krayincrm.com/features/).
-
-**For Developers**:
-Take advantage of two of the hottest frameworks used in this project -- Laravel and Vue.js -- both of which have been used in Krayin CRM.
-
-### Documentation
-
-#### Krayin Documentation [https://devdocs.krayincrm.com](https://devdocs.krayincrm.com)
-
-### Requirements
-
--   **SERVER**: Apache 2 or NGINX.
--   **RAM**: 3 GB or higher.
--   **PHP**: 8.3 or higher
--   **Composer**: 2.5 or higher
--   **For MySQL users**: 8.0.32 or higher.
--   **For MariaDB users**: 11.4 LTS or higher (11.8 LTS recommended).
-
-### Installation and Configuration
-
-##### Execute these commands below, in order
-
-```
-composer create-project
+```bash
+composer install
+cp .env.example .env        # then set APP_URL, the database and mail settings
+php artisan blueraiz-crm:install
 ```
 
--   Find **.env** file in root directory and change the **APP_URL** param to your **domain**.
+Log in at `http(s)://your-domain/admin/login` with the administrator you created during
+installation.
 
--   Also, Configure the **Mail** and **Database** parameters inside **.env** file.
+Before going to production, drop the development dependencies:
 
-```
-php artisan krayin-crm:install
-```
-
-**To execute Krayin**:
-
-##### On server:
-
-Warning: Before going into production mode we recommend you uninstall developer dependencies.
-In order to do that, run the command below:
-
-> composer install --no-dev
-
-```
-Open the specified entry point in your hosts file in your browser or make an entry in hosts file if not done.
+```bash
+composer install --no-dev
 ```
 
-##### On local:
+## Configuration
 
+| Variable | Purpose |
+|----------|---------|
+| `APP_NAME` | Product name shown in the browser title and emails (`Blueraiz CRM`). |
+| `BLUERAIZ_URL` | Base URL for the links on the Help page (`https://blueraiz.com`). |
+| `BLUERAIZ_SUPPORT_URL`, `BLUERAIZ_DOCS_URL`, … | Override a single Help page link. See `packages/Blueraiz/Admin/src/Config/support.php`. |
+
+The logo, favicon, footer text and brand color can also be changed at runtime from
+**Admin → Configuration → General**.
+
+## Development
+
+```bash
+php artisan test --compact   # run the Pest test suite
+./vendor/bin/pint            # format the code
 ```
-php artisan route:clear
-php artisan serve
-```
 
+Modules live in `packages/Blueraiz/{Module}/src` under the `Blueraiz\{Module}` namespace.
 
-**How to log in as admin:**
+## Upgrading from Krayin
 
-> _http(s)://example.com/admin/login_
+The code moved from the `Webkul\` namespace to `Blueraiz\`. For an existing Krayin installation:
 
-```
-email:admin@example.com
-password:admin123
-```
+1. Let the queue drain (`jobs` must be empty). Queued jobs hold serialized `Webkul\` class names
+   and cannot run after the upgrade.
+2. Deploy the code, then run `composer dump-autoload` and `php artisan optimize:clear`.
+3. Run `php artisan migrate`. It moves stored class names, such as API token owners, to the
+   `Blueraiz\` namespace.
+4. Rebuild the front-end assets if you serve them from source.
 
-### Krayin Cloud Hosting
+Sessions are named after `APP_NAME`, so users will be asked to log in again.
 
-[Krayin CRM Cloud Hosting](https://krayincrm.com/crm-cloud-hosting) is a fully managed hosting solution where our team sets up, secures, and configures your Krayin CRM on reliable infrastructure.
+## Credits
 
-Get a ready-to-use CRM on your own domain, without manual installation or infrastructure complexity, and focus on growing your business while we handle the technology.
+Blueraiz CRM is built on [Krayin CRM](https://krayincrm.com), an open-source project by
+[Webkul](https://webkul.com). Thanks to the Krayin team and its contributors.
 
-![Krayin CRM Cloud Hosting](https://raw.githubusercontent.com/krayin/temp-media/master/cloud_hosting.png)
+## License
 
-### Krayin CRM Multi Tenant SaaS
+Blueraiz CRM is open-sourced software licensed under the [MIT license](LICENSE). The original
+Krayin CRM copyright notice is kept in the license file, as the MIT license requires.
 
-[Krayin CRM Multi Tenant SaaS](https://krayincrm.com/extensions/krayin-crm-multi-tenant-saas-extension/) Krayin Multitenant SaaS is a Laravel-based CRM solution that allows multiple businesses (tenants) to use a single application instance while keeping their data isolated and secure.
+## Security vulnerabilities
 
-![enter image description here](https://raw.githubusercontent.com/krayin/temp-media/master/krayin-saas.png)
-
-### WhatsApp CRM Integration
-
-[Krayin CRM WhatsApp](https://krayincrm.com/extensions/krayin-crm-whatsapp-extension/) Extension enables the store administrator to generate leads via their WhatsApp number.
-
-![enter image description here](https://raw.githubusercontent.com/krayin/temp-media/master/krayin-crm-whatsapp-integration.png)
-
-### VoIP CRM Integration
-
-[Krayin CRM VoIP](https://krayincrm.com/extensions/krayin-crm-voip/) extension allows the user to make Trunk calls over a broadband Internet connection and the user can also perform Inbound routes.
-
-![enter image description here](https://raw.githubusercontent.com/krayin/temp-media/master/krayin-voip.png)
-
-### License
-
-Krayin CRM is a fully open-source CRM framework which will always be free under the [MIT License](https://github.com/krayin/laravel-crm/blob/2.1/LICENSE).
-
-### Security Vulnerabilities
-
-Please don't disclose security vulnerabilities publicly. If you find any security vulnerability in Krayin CRM then please email us: sales@krayincrm.com.
+Please do not open public issues for security problems. Email **support@blueraiz.com** instead.
+See [SECURITY.md](SECURITY.md).

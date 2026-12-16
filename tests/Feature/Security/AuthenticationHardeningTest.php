@@ -1,10 +1,10 @@
 <?php
 
+use Blueraiz\User\Models\Role;
+use Blueraiz\User\Models\User;
 use Illuminate\Foundation\Testing\DatabaseTransactions;
 use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\URL;
-use Webkul\User\Models\Role;
-use Webkul\User\Models\User;
 
 /**
  * Hardening around the admin authentication endpoints.

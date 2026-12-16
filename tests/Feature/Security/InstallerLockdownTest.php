@@ -1,8 +1,8 @@
 <?php
 
+use Blueraiz\Installer\Helpers\DatabaseManager;
+use Blueraiz\Installer\Http\Middleware\CanInstall;
 use Illuminate\Http\Request;
-use Webkul\Installer\Helpers\DatabaseManager;
-use Webkul\Installer\Http\Middleware\CanInstall;
 
 /**
  * The installer API endpoints overwrite the administrator account and re-run `migrate:fresh`
@@ -19,7 +19,7 @@ use Webkul\Installer\Http\Middleware\CanInstall;
 beforeEach(function () {
     $this->originalStoragePath = app()->storagePath();
 
-    $this->tempStorage = sys_get_temp_dir().'/krayin-installer-test-'.bin2hex(random_bytes(6));
+    $this->tempStorage = sys_get_temp_dir().'/blueraiz-installer-test-'.bin2hex(random_bytes(6));
 
     mkdir($this->tempStorage, 0777, true);
 

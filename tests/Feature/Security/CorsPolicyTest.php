@@ -28,7 +28,7 @@ it('ships a policy without wildcards, credentials or admin paths', function (str
         ->and($policy['supports_credentials'])->toBeFalse();
 })->with([
     'published config' => [dirname(__DIR__, 3).'/config/cors.php'],
-    'package template' => [dirname(__DIR__, 3).'/packages/Webkul/Core/src/Config/cors.php'],
+    'package template' => [dirname(__DIR__, 3).'/packages/Blueraiz/Core/src/Config/cors.php'],
 ]);
 
 it('ignores a bare wildcard in CORS_ALLOWED_ORIGINS', function () {

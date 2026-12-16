@@ -1,17 +1,17 @@
 <?php
 
+use Blueraiz\Attribute\Models\Attribute;
+use Blueraiz\Attribute\Models\AttributeOption;
+use Blueraiz\Attribute\Models\AttributeValue;
+use Blueraiz\Contact\Models\Person;
+use Blueraiz\Lead\Models\Lead;
+use Blueraiz\Lead\Models\Source;
+use Blueraiz\Lead\Models\Type;
+use Blueraiz\Product\Models\Product;
+use Blueraiz\User\Models\Role;
+use Blueraiz\User\Models\User;
+use Blueraiz\Warehouse\Models\Warehouse;
 use Illuminate\Foundation\Testing\DatabaseTransactions;
-use Webkul\Attribute\Models\Attribute;
-use Webkul\Attribute\Models\AttributeOption;
-use Webkul\Attribute\Models\AttributeValue;
-use Webkul\Contact\Models\Person;
-use Webkul\Lead\Models\Lead;
-use Webkul\Lead\Models\Source;
-use Webkul\Lead\Models\Type;
-use Webkul\Product\Models\Product;
-use Webkul\User\Models\Role;
-use Webkul\User\Models\User;
-use Webkul\Warehouse\Models\Warehouse;
 
 uses(DatabaseTransactions::class);
 

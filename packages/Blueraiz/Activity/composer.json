@@ -1,0 +1,28 @@
+{
+    "name": "blueraiz/laravel-activity",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Jitendra Singh",
+            "email": "jitendra@webkul.com"
+        }
+    ],
+    "require": {
+        "blueraiz/laravel-core": "^1.0",
+        "blueraiz/laravel-user": "^1.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Blueraiz\\Activity\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Blueraiz\\Activity\\Providers\\ActivityServiceProvider"
+            ],
+            "aliases": {}
+        }
+    },
+    "minimum-stability": "dev"
+}

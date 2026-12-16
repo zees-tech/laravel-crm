@@ -1,17 +1,17 @@
 <?php
 
+use Blueraiz\Contact\Models\Person;
+use Blueraiz\Email\Models\Attachment;
+use Blueraiz\Email\Models\Email;
+use Blueraiz\Email\Repositories\AttachmentRepository;
+use Blueraiz\Lead\Models\Lead;
+use Blueraiz\Tag\Models\Tag;
+use Blueraiz\User\Models\Role;
+use Blueraiz\User\Models\User;
 use Illuminate\Foundation\Testing\DatabaseTransactions;
 use Illuminate\Http\UploadedFile;
 use Illuminate\Support\Facades\File;
 use Illuminate\Support\Facades\Storage;
-use Webkul\Contact\Models\Person;
-use Webkul\Email\Models\Attachment;
-use Webkul\Email\Models\Email;
-use Webkul\Email\Repositories\AttachmentRepository;
-use Webkul\Lead\Models\Lead;
-use Webkul\Tag\Models\Tag;
-use Webkul\User\Models\Role;
-use Webkul\User\Models\User;
 
 /**
  * Access control for the mail section, complementing MailObjectLevelAuthorizationTest (data scope):
@@ -39,7 +39,7 @@ const MAIL_PERMISSIONS = [
 ];
 
 beforeEach(function () {
-    $this->diskRoot = sys_get_temp_dir().'/krayin-mail-'.bin2hex(random_bytes(8));
+    $this->diskRoot = sys_get_temp_dir().'/blueraiz-mail-'.bin2hex(random_bytes(8));
 
     config([
         'filesystems.disks.local.root' => $this->diskRoot.'/app',

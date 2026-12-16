@@ -2,7 +2,7 @@
 
 ## Supported Versions
 
-Krayin CRM follows Laravel's release cadence. The 2.2 line, built on
+Blueraiz CRM follows Laravel's release cadence. The 2.2 line, built on
 Laravel 12, receives bug and security fixes. The 2.1 line receives
 security fixes only. Earlier lines are End of Life, and users should
 upgrade to the latest 2.2 release.
@@ -66,7 +66,7 @@ disclose the issue publicly.
 ## Published Advisories
 
 Fixed vulnerabilities are announced as
-[GitHub Security Advisories](https://github.com/krayin/laravel-crm/security/advisories)
+GitHub Security Advisories on this repository
 and listed in the [changelog](CHANGELOG.md) of the release that fixes
 them, tagged `[security]`.
 
@@ -84,5 +84,5 @@ Reports in **English** are easiest for our team to triage quickly.
 
 ## Thank You
 
-Responsible disclosure keeps Krayin CRM and its users safe. Thank you
+Responsible disclosure keeps Blueraiz CRM and its users safe. Thank you
 for taking the time to report issues to us privately.

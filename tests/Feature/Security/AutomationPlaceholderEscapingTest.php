@@ -1,10 +1,10 @@
 <?php
 
+use Blueraiz\Automation\Helpers\Entity\Activity as ActivityHelper;
+use Blueraiz\Automation\Helpers\Entity\Lead as LeadHelper;
+use Blueraiz\Core\Contracts\Validations\Decimal;
+use Blueraiz\WebForm\Rules\PhoneNumber;
 use Illuminate\Foundation\Testing\DatabaseTransactions;
-use Webkul\Automation\Helpers\Entity\Activity as ActivityHelper;
-use Webkul\Automation\Helpers\Entity\Lead as LeadHelper;
-use Webkul\Core\Contracts\Validations\Decimal;
-use Webkul\WebForm\Rules\PhoneNumber;
 
 /**
  * Workflow placeholders (`{%leads.title%}` and friends) are substituted into three different
@@ -89,7 +89,7 @@ it('leaves an ordinary value readable in every context', function () {
  */
 it('substitutes the webhook endpoint in url context and its json fields in json context', function () {
     $source = file_get_contents(
-        base_path('packages/Webkul/Automation/src/Helpers/Entity/AbstractEntity.php')
+        base_path('packages/Blueraiz/Automation/src/Helpers/Entity/AbstractEntity.php')
     );
 
     expect($source)->toContain("\$webhook->end_point, 'url'");
@@ -163,7 +163,7 @@ it('still accepts a valid decimal', function () {
  */
 it('prompts for the admin password without echoing it or offering a default', function () {
     $source = file_get_contents(
-        base_path('packages/Webkul/Installer/src/Console/Commands/Installer.php')
+        base_path('packages/Blueraiz/Installer/src/Console/Commands/Installer.php')
     );
 
     // The prompt is the hidden one.

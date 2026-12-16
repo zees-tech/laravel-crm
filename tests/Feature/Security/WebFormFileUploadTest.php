@@ -1,12 +1,12 @@
 <?php
 
+use Blueraiz\Attribute\Models\Attribute;
+use Blueraiz\Attribute\Models\AttributeValue;
+use Blueraiz\WebForm\Models\WebForm;
+use Blueraiz\WebForm\Models\WebFormAttribute;
 use Illuminate\Foundation\Testing\DatabaseTransactions;
 use Illuminate\Http\UploadedFile;
 use Illuminate\Support\Facades\Storage;
-use Webkul\Attribute\Models\Attribute;
-use Webkul\Attribute\Models\AttributeValue;
-use Webkul\WebForm\Models\WebForm;
-use Webkul\WebForm\Models\WebFormAttribute;
 
 uses(DatabaseTransactions::class);
 
@@ -25,7 +25,7 @@ uses(DatabaseTransactions::class);
  */
 function isolatePublicDisk(): void
 {
-    $root = sys_get_temp_dir().'/krayin-upload-'.bin2hex(random_bytes(8));
+    $root = sys_get_temp_dir().'/blueraiz-upload-'.bin2hex(random_bytes(8));
 
     config([
         'filesystems.disks.public.root' => $root,

@@ -1,6 +1,6 @@
 {
   "src/Resources/assets/css/app.css": {
-    "file": "assets/app-D6toK770.css",
+    "file": "assets/app-inAoiAc-.css",
     "src": "src/Resources/assets/css/app.css",
     "isEntry": true
   },
@@ -20,13 +20,13 @@
     "file": "assets/icomoon-B5aogpno.woff",
     "src": "src/Resources/assets/fonts/icomoon.woff"
   },
-  "src/Resources/assets/images/favicon.ico": {
-    "file": "assets/favicon-BtbgZBji.ico",
-    "src": "src/Resources/assets/images/favicon.ico"
+  "src/Resources/assets/images/blueraiz-logo.svg": {
+    "file": "assets/blueraiz-logo-BmgGBEPj.svg",
+    "src": "src/Resources/assets/images/blueraiz-logo.svg"
   },
-  "src/Resources/assets/images/krayin-logo.svg": {
-    "file": "assets/krayin-logo-D5SO44Ys.svg",
-    "src": "src/Resources/assets/images/krayin-logo.svg"
+  "src/Resources/assets/images/favicon.ico": {
+    "file": "assets/favicon-DQSXX56P.ico",
+    "src": "src/Resources/assets/images/favicon.ico"
   },
   "src/Resources/assets/images/spinner.svg": {
     "file": "assets/spinner-CWS6ej98.svg",

@@ -1,8 +1,8 @@
 <?php
 
-use Webkul\Email\Helpers\HtmlFilter;
-use Webkul\Email\InboundEmailProcessor\SendgridEmailProcessor;
-use Webkul\Email\InboundEmailProcessor\WebklexImapEmailProcessor;
+use Blueraiz\Email\Helpers\HtmlFilter;
+use Blueraiz\Email\InboundEmailProcessor\SendgridEmailProcessor;
+use Blueraiz\Email\InboundEmailProcessor\WebklexImapEmailProcessor;
 
 /**
  * An inbound message's body is filtered however it arrives.

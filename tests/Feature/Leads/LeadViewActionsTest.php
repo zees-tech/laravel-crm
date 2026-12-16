@@ -1,16 +1,16 @@
 <?php
 
+use Blueraiz\Contact\Models\Person;
+use Blueraiz\Lead\Models\Lead;
+use Blueraiz\Lead\Models\Product as LeadProduct;
+use Blueraiz\Lead\Models\Source;
+use Blueraiz\Lead\Models\Type;
+use Blueraiz\Product\Models\Product;
+use Blueraiz\Quote\Models\Quote;
+use Blueraiz\Quote\Models\QuoteItem;
+use Blueraiz\Quote\Repositories\QuoteRepository;
+use Blueraiz\Tag\Models\Tag;
 use Illuminate\Foundation\Testing\DatabaseTransactions;
-use Webkul\Contact\Models\Person;
-use Webkul\Lead\Models\Lead;
-use Webkul\Lead\Models\Product as LeadProduct;
-use Webkul\Lead\Models\Source;
-use Webkul\Lead\Models\Type;
-use Webkul\Product\Models\Product;
-use Webkul\Quote\Models\Quote;
-use Webkul\Quote\Models\QuoteItem;
-use Webkul\Quote\Repositories\QuoteRepository;
-use Webkul\Tag\Models\Tag;
 
 uses(DatabaseTransactions::class);
 

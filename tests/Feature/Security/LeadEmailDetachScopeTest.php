@@ -1,11 +1,11 @@
 <?php
 
+use Blueraiz\Contact\Repositories\PersonRepository;
+use Blueraiz\Email\Models\Email;
+use Blueraiz\Lead\Models\Lead;
+use Blueraiz\User\Models\Role;
+use Blueraiz\User\Models\User;
 use Illuminate\Foundation\Testing\DatabaseTransactions;
-use Webkul\Contact\Repositories\PersonRepository;
-use Webkul\Email\Models\Email;
-use Webkul\Lead\Models\Lead;
-use Webkul\User\Models\Role;
-use Webkul\User\Models\User;
 
 uses(DatabaseTransactions::class);
 

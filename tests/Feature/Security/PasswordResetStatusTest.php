@@ -1,9 +1,9 @@
 <?php
 
+use Blueraiz\Admin\Http\Controllers\User\ResetPasswordController;
+use Blueraiz\User\Models\Role;
+use Blueraiz\User\Models\User;
 use Illuminate\Foundation\Testing\DatabaseTransactions;
-use Webkul\Admin\Http\Controllers\User\ResetPasswordController;
-use Webkul\User\Models\Role;
-use Webkul\User\Models\User;
 
 /**
  * Completing a password reset must not sign in a deactivated account.

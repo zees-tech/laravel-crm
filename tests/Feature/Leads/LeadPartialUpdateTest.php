@@ -1,8 +1,8 @@
 <?php
 
+use Blueraiz\Lead\Models\Lead;
+use Blueraiz\Lead\Models\Stage;
 use Illuminate\Foundation\Testing\DatabaseTransactions;
-use Webkul\Lead\Models\Lead;
-use Webkul\Lead\Models\Stage;
 
 uses(DatabaseTransactions::class);
 

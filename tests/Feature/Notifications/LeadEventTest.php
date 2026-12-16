@@ -1,12 +1,12 @@
 <?php
 
+use Blueraiz\Lead\Models\Pipeline;
+use Blueraiz\Lead\Models\Source;
+use Blueraiz\Lead\Models\Type;
+use Blueraiz\User\Models\Role;
+use Blueraiz\User\Models\User;
 use Illuminate\Foundation\Testing\DatabaseTransactions;
 use Illuminate\Support\Facades\Event;
-use Webkul\Lead\Models\Pipeline;
-use Webkul\Lead\Models\Source;
-use Webkul\Lead\Models\Type;
-use Webkul\User\Models\Role;
-use Webkul\User\Models\User;
 
 uses(DatabaseTransactions::class);
 

@@ -1,12 +1,12 @@
 <?php
 
+use Blueraiz\Contact\Models\Person;
+use Blueraiz\Email\Models\Email;
+use Blueraiz\Lead\Models\Lead;
+use Blueraiz\User\Models\Role;
+use Blueraiz\User\Models\User;
 use Illuminate\Foundation\Testing\DatabaseTransactions;
 use Illuminate\Support\Facades\Event;
-use Webkul\Contact\Models\Person;
-use Webkul\Email\Models\Email;
-use Webkul\Lead\Models\Lead;
-use Webkul\User\Models\Role;
-use Webkul\User\Models\User;
 
 /**
  * The mail read path (`view`, `download`) scopes a linked mail to whoever owns the lead or person

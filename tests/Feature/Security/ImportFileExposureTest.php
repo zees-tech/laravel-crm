@@ -1,11 +1,11 @@
 <?php
 
+use Blueraiz\DataTransfer\Helpers\Import;
+use Blueraiz\DataTransfer\Models\Import as ImportModel;
 use Illuminate\Foundation\Testing\DatabaseTransactions;
 use Illuminate\Http\UploadedFile;
 use Illuminate\Support\Facades\File;
 use Illuminate\Support\Facades\Storage;
-use Webkul\DataTransfer\Helpers\Import;
-use Webkul\DataTransfer\Models\Import as ImportModel;
 
 uses(DatabaseTransactions::class);
 
@@ -24,7 +24,7 @@ const IMPORT_RANDOM_PATH = '/^imports\/[A-Za-z0-9]{40}\.(csv|txt)$/';
  * developer's storage and parallel processes do not clear each other's files.
  */
 beforeEach(function () {
-    $this->diskRoot = sys_get_temp_dir().'/krayin-import-'.bin2hex(random_bytes(8));
+    $this->diskRoot = sys_get_temp_dir().'/blueraiz-import-'.bin2hex(random_bytes(8));
 
     config([
         'filesystems.disks.local.root' => $this->diskRoot.'/app',
@@ -191,7 +191,7 @@ it('moves files earlier imports left on the public disk to the private disk', fu
     Storage::disk('public')->put('data-transfer/samples/leads.csv', 'sample');
 
     $migration = require base_path(
-        'packages/Webkul/DataTransfer/src/Database/Migrations/2026_11_05_000000_move_import_files_to_private_disk.php'
+        'packages/Blueraiz/DataTransfer/src/Database/Migrations/2026_11_05_000000_move_import_files_to_private_disk.php'
     );
 
     $migration->up();
@@ -302,7 +302,7 @@ it('renames the misspelt skip errors strategy saved by earlier imports', functio
     $import->update(['validation_strategy' => 'skip-erros']);
 
     $migration = require base_path(
-        'packages/Webkul/DataTransfer/src/Database/Migrations/2026_11_05_000001_fix_skip_errors_import_validation_strategy.php'
+        'packages/Blueraiz/DataTransfer/src/Database/Migrations/2026_11_05_000001_fix_skip_errors_import_validation_strategy.php'
     );
 
     $migration->up();

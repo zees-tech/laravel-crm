@@ -1,13 +1,13 @@
 ---
 name: crm-package-development
-description: Use when creating a new Krayin CRM package or module, extending CRM functionality via a package, or adding custom business logic without modifying core files. Also use for any translation work — adding or moving lang files, adding a locale, or deciding whether a package gets its own Resources/lang directory — and whenever a fix or feature needs a CHANGELOG.md entry. Covers Laravel package structure, service providers, migrations, models, repositories, routes, controllers, views, localization, changelog entries, config, ACL, and menus.
+description: Use when creating a new Blueraiz CRM package or module, extending CRM functionality via a package, or adding custom business logic without modifying core files. Also use for any translation work — adding or moving lang files, adding a locale, or deciding whether a package gets its own Resources/lang directory — and whenever a fix or feature needs a CHANGELOG.md entry. Covers Laravel package structure, service providers, migrations, models, repositories, routes, controllers, views, localization, changelog entries, config, ACL, and menus.
 ---
 
-# Skill: CRM Package Development (Krayin CRM)
+# Skill: CRM Package Development (Blueraiz CRM)
 
 ## Purpose
 This skill guides the AI agent to design and develop a new CRM package
-(module) for Krayin CRM in a clean, upgrade-safe, and maintainable way.
+(module) for Blueraiz CRM in a clean, upgrade-safe, and maintainable way.
 
 ---
 
@@ -23,15 +23,15 @@ Activate this skill when the user wants to:
 
 ## Project Context
 - Framework: Laravel
-- Product: Krayin CRM
-- Krayin CRM is already installed and running
+- Product: Blueraiz CRM
+- Blueraiz CRM is already installed and running
 - The package must integrate seamlessly with existing CRM modules
 
 ---
 
 ## Development Rules
-- Follow Krayin CRM architecture and conventions
-- Do NOT modify core Krayin files unless explicitly required
+- Follow Blueraiz CRM architecture and conventions
+- Do NOT modify core Blueraiz files unless explicitly required
 - Use Laravel package-based structure
 - All database changes must be done using migrations
 - Ensure backward compatibility and safe upgrades
@@ -44,7 +44,7 @@ A CRM package should follow this structure:
 
 ```text
 packages/
-└── Webkul/
+└── Blueraiz/
     └── PackageName/
         ├── src/
         │   ├── Providers/
@@ -139,7 +139,7 @@ call so the provider does not point at a path that no longer exists.
 2. Register it in `config/app.php` → `available_locales`. This drives both the
    admin locale dropdown (via `Core@locales`) and the web installer.
 3. Add it to `$locales` in
-   `packages/Webkul/Installer/src/Console/Commands/Installer.php` so the CLI
+   `packages/Blueraiz/Installer/src/Console/Commands/Installer.php` so the CLI
    installer offers it.
 4. If the script is right-to-left, add it to the `['fa', 'ar']` checks in the
    Admin layout Blade files.
@@ -151,7 +151,7 @@ keys actually resolve:
 
 ```bash
 php artisan tinker --execute='app()->setLocale("<locale>"); echo trans("admin::app.<your.key>");'
-./vendor/bin/pint --test packages/Webkul/<Package>
+./vendor/bin/pint --test packages/Blueraiz/<Package>
 ```
 
 A key that resolves to its own name (`admin::app.foo.bar`) is missing.
@@ -218,5 +218,5 @@ released headings show the expected style: `## **v2.2.4 (20th of July 2026)** *R
   the `#NNNN` prefix and leave the tag, then fill the number in once it is
   opened.
 - **Do not bump the version constant as part of a feature or fix.**
-  `KRAYIN_VERSION` in `packages/Webkul/Core/src/Core.php` is incremented in the
+  `BLUERAIZ_VERSION` in `packages/Blueraiz/Core/src/Core.php` is incremented in the
   release commit, together with dating the changelog heading — not per change.

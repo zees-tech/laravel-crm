@@ -1,13 +1,13 @@
 <?php
 
+use Blueraiz\DataTransfer\Helpers\Import;
+use Blueraiz\DataTransfer\Models\Import as ImportModel;
+use Blueraiz\User\Models\Role;
+use Blueraiz\User\Models\User;
 use Illuminate\Foundation\Testing\DatabaseTransactions;
 use Illuminate\Http\UploadedFile;
 use Illuminate\Support\Facades\File;
 use Illuminate\Support\Facades\Storage;
-use Webkul\DataTransfer\Helpers\Import;
-use Webkul\DataTransfer\Models\Import as ImportModel;
-use Webkul\User\Models\Role;
-use Webkul\User\Models\User;
 
 /**
  * Access control for bulk import (Settings → Data Transfer → Imports), complementing
@@ -34,7 +34,7 @@ const IMPORT_PERMISSIONS = [
 const IMPORT_VIEW = 'settings.automation.data_transfer.imports';
 
 beforeEach(function () {
-    $this->diskRoot = sys_get_temp_dir().'/krayin-import-acl-'.bin2hex(random_bytes(8));
+    $this->diskRoot = sys_get_temp_dir().'/blueraiz-import-acl-'.bin2hex(random_bytes(8));
 
     config([
         'filesystems.disks.local.root' => $this->diskRoot.'/app',

@@ -1,14 +1,14 @@
 <?php
 
+use Blueraiz\Admin\Repositories\NotificationRepository;
+use Blueraiz\User\Models\Role;
+use Blueraiz\User\Models\User;
 use Illuminate\Foundation\Testing\DatabaseTransactions;
-use Webkul\Admin\Repositories\NotificationRepository;
-use Webkul\User\Models\Role;
-use Webkul\User\Models\User;
 
 /**
  * Who a notification is addressed to.
  *
- * Data scope and role permissions are independent in Krayin, so both are checked: a user with a
+ * Data scope and role permissions are independent in Blueraiz, so both are checked: a user with a
  * global scope but no access to a module would otherwise be told about every record in it — the
  * record's title and owner — while being unable to open any of them.
  */

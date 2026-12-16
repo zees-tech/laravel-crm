@@ -1,21 +1,21 @@
 <?php
 
-use Webkul\Admin\Providers\ModuleServiceProvider as AdminModuleServiceProvider;
-use Webkul\Attribute\Providers\ModuleServiceProvider as AttributeModuleServiceProvider;
-use Webkul\Automation\Providers\ModuleServiceProvider as AutomationModuleServiceProvider;
-use Webkul\Contact\Providers\ModuleServiceProvider as ContactModuleServiceProvider;
-use Webkul\Core\Providers\ModuleServiceProvider as CoreModuleServiceProvider;
-use Webkul\DataGrid\Providers\ModuleServiceProvider as DataGridModuleServiceProvider;
-use Webkul\DataTransfer\Providers\ModuleServiceProvider as DataTransferModuleServiceProvider;
-use Webkul\Email\Providers\ModuleServiceProvider as EmailModuleServiceProvider;
-use Webkul\EmailTemplate\Providers\ModuleServiceProvider as EmailTemplateModuleServiceProvider;
-use Webkul\Lead\Providers\ModuleServiceProvider as LeadModuleServiceProvider;
-use Webkul\Product\Providers\ModuleServiceProvider as ProductModuleServiceProvider;
-use Webkul\Quote\Providers\ModuleServiceProvider as QuoteModuleServiceProvider;
-use Webkul\Tag\Providers\ModuleServiceProvider as TagModuleServiceProvider;
-use Webkul\User\Providers\ModuleServiceProvider as UserModuleServiceProvider;
-use Webkul\Warehouse\Providers\ModuleServiceProvider as WarehouseModuleServiceProvider;
-use Webkul\WebForm\Providers\ModuleServiceProvider as WebFormModuleServiceProvider;
+use Blueraiz\Admin\Providers\ModuleServiceProvider as AdminModuleServiceProvider;
+use Blueraiz\Attribute\Providers\ModuleServiceProvider as AttributeModuleServiceProvider;
+use Blueraiz\Automation\Providers\ModuleServiceProvider as AutomationModuleServiceProvider;
+use Blueraiz\Contact\Providers\ModuleServiceProvider as ContactModuleServiceProvider;
+use Blueraiz\Core\Providers\ModuleServiceProvider as CoreModuleServiceProvider;
+use Blueraiz\DataGrid\Providers\ModuleServiceProvider as DataGridModuleServiceProvider;
+use Blueraiz\DataTransfer\Providers\ModuleServiceProvider as DataTransferModuleServiceProvider;
+use Blueraiz\Email\Providers\ModuleServiceProvider as EmailModuleServiceProvider;
+use Blueraiz\EmailTemplate\Providers\ModuleServiceProvider as EmailTemplateModuleServiceProvider;
+use Blueraiz\Lead\Providers\ModuleServiceProvider as LeadModuleServiceProvider;
+use Blueraiz\Product\Providers\ModuleServiceProvider as ProductModuleServiceProvider;
+use Blueraiz\Quote\Providers\ModuleServiceProvider as QuoteModuleServiceProvider;
+use Blueraiz\Tag\Providers\ModuleServiceProvider as TagModuleServiceProvider;
+use Blueraiz\User\Providers\ModuleServiceProvider as UserModuleServiceProvider;
+use Blueraiz\Warehouse\Providers\ModuleServiceProvider as WarehouseModuleServiceProvider;
+use Blueraiz\WebForm\Providers\ModuleServiceProvider as WebFormModuleServiceProvider;
 
 return [
     'modules' => [

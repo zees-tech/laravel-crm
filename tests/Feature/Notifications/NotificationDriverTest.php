@@ -1,6 +1,6 @@
 <?php
 
-use Webkul\Admin\Services\NotificationDriver;
+use Blueraiz\Admin\Services\NotificationDriver;
 
 /**
  * Polling is the guaranteed fallback.

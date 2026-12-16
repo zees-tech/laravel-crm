@@ -1,0 +1,35 @@
+{
+    "name": "blueraiz/laravel-admin",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Jitendra Singh",
+            "email": "jitendra@webkul.com"
+        }
+    ],
+    "require": {
+        "blueraiz/laravel-attribute": "^1.0",
+        "blueraiz/laravel-contact": "^1.0",
+        "blueraiz/laravel-core": "^1.0",
+        "blueraiz/laravel-email": "^1.0",
+        "blueraiz/laravel-lead": "^1.0",
+        "blueraiz/laravel-product": "^1.0",
+        "blueraiz/laravel-tag": "^1.0",
+        "blueraiz/laravel-ui": "^1.0",
+        "blueraiz/laravel-user": "^1.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Blueraiz\\Admin\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Blueraiz\\Admin\\Providers\\AdminServiceProvider"
+            ],
+            "aliases": {}
+        }
+    },
+    "minimum-stability": "dev"
+}

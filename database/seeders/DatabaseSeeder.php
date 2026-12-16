@@ -2,8 +2,8 @@
 
 namespace Database\Seeders;
 
+use Blueraiz\Installer\Database\Seeders\DatabaseSeeder as BlueraizDatabaseSeeder;
 use Illuminate\Database\Seeder;
-use Webkul\Installer\Database\Seeders\DatabaseSeeder as KrayinDatabaseSeeder;
 
 class DatabaseSeeder extends Seeder
 {
@@ -14,6 +14,6 @@ class DatabaseSeeder extends Seeder
      */
     public function run()
     {
-        $this->call(KrayinDatabaseSeeder::class);
+        $this->call(BlueraizDatabaseSeeder::class);
     }
 }
