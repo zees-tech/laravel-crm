@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "ea02ee3546f8e30bd7c33250c18df509",
+    "content-hash": "b193e3c7ba008e069c77d798d9e6c8b5",
     "packages": [
         {
             "name": "barryvdh/laravel-dompdf",
@@ -10172,52 +10172,6 @@
             "time": "2025-03-19T14:43:43+00:00"
         },
         {
-            "name": "krayin/krayin-package-generator",
-            "version": "dev-master",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/krayin/krayin-package-generator.git",
-                "reference": "b9a61169ca985e45e83b9225c885b77692793f39"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/krayin/krayin-package-generator/zipball/b9a61169ca985e45e83b9225c885b77692793f39",
-                "reference": "b9a61169ca985e45e83b9225c885b77692793f39",
-                "shasum": ""
-            },
-            "default-branch": true,
-            "type": "library",
-            "extra": {
-                "laravel": {
-                    "aliases": [],
-                    "providers": [
-                        "Webkul\\PackageGenerator\\Providers\\PackageGeneratorServiceProvider"
-                    ]
-                }
-            },
-            "autoload": {
-                "psr-4": {
-                    "Webkul\\PackageGenerator\\": "src/"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Jitendra Singh",
-                    "email": "jitendra@webkul.com"
-                }
-            ],
-            "description": "Krayin Package Generator",
-            "support": {
-                "issues": "https://github.com/krayin/krayin-package-generator/issues",
-                "source": "https://github.com/krayin/krayin-package-generator/tree/v2.0.0"
-            },
-            "time": "2024-09-27T04:57:16+00:00"
-        },
-        {
             "name": "larastan/larastan",
             "version": "v3.14.0",
             "source": {
@@ -13674,9 +13628,7 @@
     ],
     "aliases": [],
     "minimum-stability": "stable",
-    "stability-flags": {
-        "krayin/krayin-package-generator": 20
-    },
+    "stability-flags": {},
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {
@@ -13686,5 +13638,5 @@
     "platform-overrides": {
         "php": "8.3.30"
     },
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.11.0"
 }

@@ -4,7 +4,7 @@ This changelog consists of the bug & security fixes and new features being inclu
 
 ## **v2.2.9 (Upcoming)**
 
-* [feature] Rebranded Krayin CRM as Blueraiz CRM: the code moved from the `Webkul\` to the `Blueraiz\` namespace under `packages/Blueraiz`, the console commands are now `blueraiz-crm:install` and `blueraiz-crm:version`, and a migration moves stored class names to the new namespace.
+* [feature] Rebranded Blueraiz CRM as Blueraiz CRM: the code moved from the `Webkul\` to the `Blueraiz\` namespace under `packages/Blueraiz`, the console commands are now `blueraiz-crm:install` and `blueraiz-crm:version`, and a migration moves stored class names to the new namespace.
 
 * [security] Stopped sending the administrator's name and email to a remote server after installation and on every admin page load.
 

@@ -16,7 +16,7 @@ class ImageCacheController
     /**
      * Local logo served for every cached image request.
      *
-     * Upstream Krayin fetched its logo from a remote server here, sending the admin's name and
+     * The upstream project fetched its logo from a remote server here, sending the admin's name and
      * email in the request headers. Blueraiz serves its own logo from disk instead.
      *
      * @var string

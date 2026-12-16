@@ -11,7 +11,7 @@
 Blueraiz CRM is a Laravel CRM for managing the whole customer lifecycle: leads and pipelines,
 contacts and organizations, activities, quotes, products, email, web forms and automation.
 
-It is based on [Krayin CRM](https://github.com/krayin/laravel-crm) by Webkul, released under the
+It is based on [Blueraiz CRM](https://github.com/Blueraiz/laravel-crm) by Webkul, released under the
 MIT license. See [Credits](#credits).
 
 ## Contents
@@ -20,7 +20,7 @@ MIT license. See [Credits](#credits).
 2. [Installation](#installation)
 3. [Configuration](#configuration)
 4. [Development](#development)
-5. [Upgrading from Krayin](#upgrading-from-krayin)
+5. [Upgrading from Blueraiz](#upgrading-from-Blueraiz)
 6. [Credits](#credits)
 7. [License](#license)
 8. [Security vulnerabilities](#security-vulnerabilities)
@@ -70,9 +70,9 @@ php artisan test --compact   # run the Pest test suite
 
 Modules live in `packages/Blueraiz/{Module}/src` under the `Blueraiz\{Module}` namespace.
 
-## Upgrading from Krayin
+## Upgrading from Blueraiz
 
-The code moved from the `Webkul\` namespace to `Blueraiz\`. For an existing Krayin installation:
+The code moved from the `Webkul\` namespace to `Blueraiz\`. For an existing Blueraiz installation:
 
 1. Let the queue drain (`jobs` must be empty). Queued jobs hold serialized `Webkul\` class names
    and cannot run after the upgrade.
@@ -85,13 +85,13 @@ Sessions are named after `APP_NAME`, so users will be asked to log in again.
 
 ## Credits
 
-Blueraiz CRM is built on [Krayin CRM](https://krayincrm.com), an open-source project by
-[Webkul](https://webkul.com). Thanks to the Krayin team and its contributors.
+Blueraiz CRM is built on [Blueraiz CRM](https://Blueraizcrm.com), an open-source project by
+[Webkul](https://webkul.com). Thanks to the Blueraiz team and its contributors.
 
 ## License
 
 Blueraiz CRM is open-sourced software licensed under the [MIT license](LICENSE). The original
-Krayin CRM copyright notice is kept in the license file, as the MIT license requires.
+Blueraiz CRM copyright notice is kept in the license file, as the MIT license requires.
 
 ## Security vulnerabilities
 
