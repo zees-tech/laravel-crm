@@ -72,7 +72,7 @@ them, tagged `[security]`.
 
 | CVE            | Issue                          | Fixed in | Reference                                                   |
 | -------------- | ------------------------------ | -------- | ----------------------------------------------------------- |
-| CVE-2026-38526 | Unrestricted file upload       | 2.2.4    | [#2585](https://github.com/Blueraiz/laravel-crm/pull/2585)    |
+| CVE-2026-38526 | Unrestricted file upload       | 2.2.4    | Upstream fix, PR #2585                                     |
 
 ---
 

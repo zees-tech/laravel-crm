@@ -11,8 +11,7 @@
 Blueraiz CRM is a Laravel CRM for managing the whole customer lifecycle: leads and pipelines,
 contacts and organizations, activities, quotes, products, email, web forms and automation.
 
-It is based on [Blueraiz CRM](https://github.com/Blueraiz/laravel-crm) by Webkul, released under the
-MIT license. See [Credits](#credits).
+It is built on an open-source, MIT-licensed CRM by Webkul. See [Credits](#credits).
 
 ## Contents
 
@@ -20,7 +19,7 @@ MIT license. See [Credits](#credits).
 2. [Installation](#installation)
 3. [Configuration](#configuration)
 4. [Development](#development)
-5. [Upgrading from Blueraiz](#upgrading-from-Blueraiz)
+5. [Upgrading an existing installation](#upgrading-an-existing-installation)
 6. [Credits](#credits)
 7. [License](#license)
 8. [Security vulnerabilities](#security-vulnerabilities)
@@ -70,9 +69,9 @@ php artisan test --compact   # run the Pest test suite
 
 Modules live in `packages/Blueraiz/{Module}/src` under the `Blueraiz\{Module}` namespace.
 
-## Upgrading from Blueraiz
+## Upgrading an existing installation
 
-The code moved from the `Webkul\` namespace to `Blueraiz\`. For an existing Blueraiz installation:
+The code moved from the `Webkul\` namespace to `Blueraiz\`. For an installation still running the original `Webkul\` code:
 
 1. Let the queue drain (`jobs` must be empty). Queued jobs hold serialized `Webkul\` class names
    and cannot run after the upgrade.
@@ -85,13 +84,13 @@ Sessions are named after `APP_NAME`, so users will be asked to log in again.
 
 ## Credits
 
-Blueraiz CRM is built on [Blueraiz CRM](https://Blueraizcrm.com), an open-source project by
-[Webkul](https://webkul.com). Thanks to the Blueraiz team and its contributors.
+Blueraiz CRM is built on an open-source CRM project by [Webkul](https://webkul.com). Thanks to
+its team and contributors.
 
 ## License
 
 Blueraiz CRM is open-sourced software licensed under the [MIT license](LICENSE). The original
-Blueraiz CRM copyright notice is kept in the license file, as the MIT license requires.
+Webkul copyright notice is kept in the license file, as the MIT license requires.
 
 ## Security vulnerabilities
 

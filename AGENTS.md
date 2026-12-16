@@ -8,7 +8,7 @@ Kilo Code, etc.).
 
 ## Framework Context
 
-- **Product:** Blueraiz CRM — a Laravel CRM based on the open-source  CRM by Webkul (MIT).
+- **Product:** Blueraiz CRM — a Laravel CRM built on an open-source, MIT-licensed CRM by Webkul.
 - **Stack:** Laravel `^12.0`, PHP `^8.3`, Pest `^3.0`, Laravel Pint `^1.18`.
 - **Follow Blueraiz's own conventions** — use the patterns already present in this
   repository's modules; do not import patterns from other Laravel products.
