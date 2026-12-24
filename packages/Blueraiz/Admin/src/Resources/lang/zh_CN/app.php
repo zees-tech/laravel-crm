@@ -53,6 +53,7 @@ return [
         'activate-warning' => '您的账户尚未激活，请联系管理员。',
         'login-error' => '凭据与我们的记录不匹配。',
         'not-permission' => '您没有权限访问管理面板。',
+        'no-organization' => '您的账户不属于此 CRM 中任何已启用的组织。请联系管理员。',
         'login' => [
             'email' => '邮箱地址',
             'forget-password-link' => '忘记密码？',

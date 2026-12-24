@@ -53,6 +53,7 @@ return [
         'activate-warning' => 'Your account is not activated yet. Please contact the administrator.',
         'login-error' => 'The credentials do not match our records.',
         'not-permission' => 'You do not have permission to access the admin panel.',
+        'no-organization' => 'Your account does not belong to an active organization in this CRM. Contact your administrator.',
         'login' => [
             'email' => 'Email Address',
             'forget-password-link' => 'Forget Password ?',

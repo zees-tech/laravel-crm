@@ -4,7 +4,11 @@ This changelog consists of the bug & security fixes and new features being inclu
 
 ## **v2.2.9 (Upcoming)**
 
-* [feature] Rebranded the CRM as Blueraiz CRM: the code moved from the `Webkul\` to the `Blueraiz\` namespace under `packages/Blueraiz`, the console commands are now `blueraiz-crm:install` and `blueraiz-crm:version`, and a migration moves stored class names to the new namespace.
+* [feature] Added the groundwork for serving several organizations from one CRM: each user belongs to one or more organizations, a NoAuth sign-in opens the organization named by NoAuth, and the `tenancy:create-org` command adds an organization. Existing users are moved into one default organization and keep working as before.
+
+* [feature] Added sign-in with NoAuth (OpenID Connect) to the admin login page, with single sign-out, optional automatic account creation, and an option to turn off email and password sign-in.
+
+* [feature] Rebranded the CRM as Blueraiz CRM, with the Blueraiz logo and icon: the code moved from the `Webkul\` to the `Blueraiz\` namespace under `packages/Blueraiz`, the console commands are now `blueraiz-crm:install` and `blueraiz-crm:version`, and a migration moves stored class names to the new namespace.
 
 * [security] Stopped sending the administrator's name and email to a remote server after installation and on every admin page load.
 

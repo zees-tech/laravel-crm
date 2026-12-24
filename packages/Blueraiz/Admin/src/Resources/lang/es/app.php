@@ -53,6 +53,7 @@ return [
         'activate-warning' => 'Tu cuenta aún no está activada. Por favor, contacta al administrador.',
         'login-error' => 'Las credenciales no coinciden con nuestros registros.',
         'not-permission' => 'No tienes permiso para acceder al panel de administración.',
+        'no-organization' => 'Tu cuenta no pertenece a ninguna organización activa de este CRM. Contacta con tu administrador.',
         'login' => [
             'email' => 'Dirección de correo electrónico',
             'forget-password-link' => '¿Olvidaste tu contraseña?',

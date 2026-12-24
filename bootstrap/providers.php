@@ -16,9 +16,11 @@ use Blueraiz\GoogleContact\Providers\GoogleContactServiceProvider;
 use Blueraiz\Installer\Providers\InstallerServiceProvider;
 use Blueraiz\Lead\Providers\LeadServiceProvider;
 use Blueraiz\Marketing\Providers\MarketingServiceProvider;
+use Blueraiz\NoAuth\Providers\NoAuthServiceProvider;
 use Blueraiz\Product\Providers\ProductServiceProvider;
 use Blueraiz\Quote\Providers\QuoteServiceProvider;
 use Blueraiz\Tag\Providers\TagServiceProvider;
+use Blueraiz\Tenancy\Providers\TenancyServiceProvider;
 use Blueraiz\User\Providers\UserServiceProvider;
 use Blueraiz\Warehouse\Providers\WarehouseServiceProvider;
 use Blueraiz\WebForm\Providers\WebFormServiceProvider;
@@ -53,11 +55,13 @@ return [
     EmailServiceProvider::class,
     GoogleContactServiceProvider::class,
     MarketingServiceProvider::class,
+    NoAuthServiceProvider::class,
     InstallerServiceProvider::class,
     LeadServiceProvider::class,
     ProductServiceProvider::class,
     QuoteServiceProvider::class,
     TagServiceProvider::class,
+    TenancyServiceProvider::class,
     UserServiceProvider::class,
     WarehouseServiceProvider::class,
     WebFormServiceProvider::class,

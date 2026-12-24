@@ -53,6 +53,7 @@ return [
         'activate-warning' => 'Sua conta ainda não foi ativada. Por favor, entre em contato com o administrador.',
         'login-error' => 'As credenciais não correspondem aos nossos registros.',
         'not-permission' => 'Você não tem permissão para acessar o painel administrativo.',
+        'no-organization' => 'Sua conta não pertence a nenhuma organização ativa neste CRM. Entre em contato com o seu administrador.',
         'login' => [
             'email' => 'Endereço de E-mail',
             'forget-password-link' => 'Esqueceu a Senha?',

@@ -53,6 +53,7 @@ return [
         'activate-warning' => 'Tài khoản của bạn chưa được kích hoạt. Vui lòng liên hệ quản trị viên.',
         'login-error' => 'Thông tin đăng nhập không khớp với hồ sơ của chúng tôi.',
         'not-permission' => 'Bạn không có quyền truy cập vào bảng quản trị.',
+        'no-organization' => 'Tài khoản của bạn không thuộc tổ chức nào đang hoạt động trong CRM này. Hãy liên hệ quản trị viên.',
         'login' => [
             'email' => 'Địa chỉ Email',
             'forget-password-link' => 'Quên Mật khẩu?',

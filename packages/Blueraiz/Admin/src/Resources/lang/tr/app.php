@@ -53,6 +53,7 @@ return [
         'activate-warning' => 'Hesabınız henüz etkinleştirilmedi. Lütfen yönetici ile iletişime geçin.',
         'login-error' => 'Kimlik bilgileri kayıtlarımızla eşleşmiyor.',
         'not-permission' => 'Yönetici paneline erişim izniniz yok.',
+        'no-organization' => 'Hesabınız bu CRM\'deki etkin bir kuruluşa ait değil. Yöneticinizle iletişime geçin.',
         'login' => [
             'email' => 'E-posta Adresi',
             'forget-password-link' => 'Şifremi Unuttum?',

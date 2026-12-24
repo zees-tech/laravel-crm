@@ -53,6 +53,7 @@ return [
         'activate-warning' => 'アカウントはまだ有効化されていません。管理者にお問い合わせください。',
         'login-error' => '認証情報が登録内容と一致しません。',
         'not-permission' => '管理パネルへのアクセス権限がありません。',
+        'no-organization' => 'お使いのアカウントは、この CRM の有効な組織に属していません。管理者にお問い合わせください。',
         'login' => [
             'email' => 'メールアドレス',
             'forget-password-link' => 'パスワードをお忘れですか？',

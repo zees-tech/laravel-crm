@@ -18,11 +18,12 @@ It is built on an open-source, MIT-licensed CRM by Webkul. See [Credits](#credit
 1. [Requirements](#requirements)
 2. [Installation](#installation)
 3. [Configuration](#configuration)
-4. [Development](#development)
-5. [Upgrading an existing installation](#upgrading-an-existing-installation)
-6. [Credits](#credits)
-7. [License](#license)
-8. [Security vulnerabilities](#security-vulnerabilities)
+4. [Sign in with NoAuth](#sign-in-with-noauth)
+5. [Development](#development)
+6. [Upgrading an existing installation](#upgrading-an-existing-installation)
+7. [Credits](#credits)
+8. [License](#license)
+9. [Security vulnerabilities](#security-vulnerabilities)
 
 ## Requirements
 
@@ -59,6 +60,34 @@ composer install --no-dev
 
 The logo, favicon, footer text and brand color can also be changed at runtime from
 **Admin → Configuration → General**.
+
+## Sign in with NoAuth
+
+The admin login page can offer **Sign in with NoAuth**, using OpenID Connect.
+
+1. In NoAuth's admin dashboard, create an OIDC client for the CRM with:
+   - redirect URI `<APP_URL>/<APP_ADMIN_PATH>/login/noauth/callback`
+   - post-logout redirect URI `<APP_URL>/<APP_ADMIN_PATH>/login`
+   - backchannel logout URI `<APP_URL>/<APP_ADMIN_PATH>/noauth/backchannel-logout`
+   - app key `crm`, if sign-ins should be for an organization
+2. Set `NOAUTH_ENABLED=true`, `NOAUTH_ISSUER` (NoAuth's issuer, ending in `/oidc`),
+   `NOAUTH_CLIENT_ID` and `NOAUTH_CLIENT_SECRET`, then run `php artisan migrate`.
+
+A NoAuth user signs in as the CRM user with the same **verified** email address. The first
+sign-in links the two accounts by NoAuth's user ID, so later email changes don't move the link.
+
+| Variable | Purpose |
+|----------|---------|
+| `NOAUTH_INTERNAL_ISSUER` | How the CRM server reaches NoAuth when that differs from the public issuer, for example `http://noauth-backend:3000/oidc` in Docker. |
+| `NOAUTH_TOKEN_AUTH_METHOD` | `client_secret_post` (default) or `client_secret_basic`, as registered in NoAuth. |
+| `NOAUTH_TENANT_ID`, `NOAUTH_ORGANIZATION_ID` | Only accept users of this NoAuth tenant or organization. |
+| `NOAUTH_AUTO_CREATE_USERS` | Create a CRM user on first sign-in, with role `NOAUTH_DEFAULT_ROLE_ID` and data scope `NOAUTH_DEFAULT_VIEW_PERMISSION`. Off by default. |
+| `NOAUTH_PASSWORD_LOGIN` | `false` allows only NoAuth sign-in: the login page goes to NoAuth, and password sign-in and reset are refused. |
+| `NOAUTH_SINGLE_SIGN_OUT` | Signing out of the CRM also signs out of NoAuth (default `true`). |
+
+Signing out of NoAuth or of another app ends the CRM session through the backchannel logout
+URI. This needs a session driver the server can delete from: `file`, `database` or `redis`,
+not `cookie`.
 
 ## Development
 

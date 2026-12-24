@@ -53,6 +53,7 @@ return [
         'activate-warning' => '고객님의 계정이 아직 활성화되지 않았습니다. 관리자에게 문의해 주세요.',
         'login-error' => '입력하신 정보가 저희 기록과 일치하지 않습니다.',
         'not-permission' => '관리자 패널에 접근할 권한이 없습니다.',
+        'no-organization' => '계정이 이 CRM의 활성 조직에 속해 있지 않습니다. 관리자에게 문의하세요.',
         'login' => [
             'email' => '이메일 주소',
             'forget-password-link' => '비밀번호를 잊으셨나요?',
