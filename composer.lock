@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "c416d99dfb5ade95ff325f1534e528bc",
+    "content-hash": "16a94d72862541e3bd8da3662fb8b757",
     "packages": [
         {
             "name": "barryvdh/laravel-dompdf",
@@ -82,6 +82,49 @@
                 }
             ],
             "time": "2026-02-21T08:51:10+00:00"
+        },
+        {
+            "name": "blueraiz/integrati-client",
+            "version": "v0.7.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/zees-tech/integrati-php.git",
+                "reference": "bd2e5001e2c2431e27e29bb5c79511f89decce73"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/zees-tech/integrati-php/zipball/bd2e5001e2c2431e27e29bb5c79511f89decce73",
+                "reference": "bd2e5001e2c2431e27e29bb5c79511f89decce73",
+                "shasum": ""
+            },
+            "require": {
+                "ext-curl": "*",
+                "ext-json": "*",
+                "php": ">=8.1"
+            },
+            "require-dev": {
+                "phpunit/phpunit": "^10.5"
+            },
+            "suggest": {
+                "ext-pdo": "For the transactional outbox (PdoOutbox)."
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Blueraiz\\Integrati\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "proprietary"
+            ],
+            "description": "Client for the Integrati hub: publish events, send and answer commands, read inboxes, verify webhooks and gateway assertions.",
+            "support": {
+                "issues": "https://github.com/zees-tech/integrati-php/issues",
+                "source": "https://github.com/zees-tech/integrati-php/tree/v0.7.0"
+            },
+            "time": "2026-12-25T14:17:13+00:00",
+            "published-time": "2026-12-25T14:25:24+00:00"
         },
         {
             "name": "brick/math",
