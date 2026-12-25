@@ -30,7 +30,23 @@ class OwnerOrg extends Model implements OwnerOrgContract
         'name',
         'noauth_org_id',
         'status',
+        'deactivated_reason',
     ];
+
+    /**
+     * Deactivated because the CRM was turned off for the organization in NoAuth.
+     */
+    public const DEACTIVATED_APP_DISABLED = 'app-disabled';
+
+    /**
+     * Deactivated because the organization was suspended in NoAuth.
+     */
+    public const DEACTIVATED_SUSPENDED = 'suspended';
+
+    /**
+     * Deactivated because the organization was deleted in NoAuth. Its CRM records are kept.
+     */
+    public const DEACTIVATED_DELETED = 'deleted';
 
     /**
      * The attributes that are castable.

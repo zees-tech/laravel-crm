@@ -4,6 +4,7 @@ namespace Blueraiz\Tenancy\Providers;
 
 use Blueraiz\Tenancy\Console\Commands\CreateOwnerOrg;
 use Blueraiz\Tenancy\Http\Middleware\ResolveOwnerOrg;
+use Blueraiz\Tenancy\Listeners\NoAuthOrganizationEvents;
 use Blueraiz\Tenancy\Listeners\NoAuthSignIn;
 use Blueraiz\Tenancy\Models\OwnerOrgProxy;
 use Blueraiz\Tenancy\Scopes\OwnerOrgScope;
@@ -29,6 +30,8 @@ class TenancyServiceProvider extends ServiceProvider
         Event::listen('noauth.login.verifying', [NoAuthSignIn::class, 'verifying']);
 
         Event::listen('noauth.login.before', [NoAuthSignIn::class, 'signingIn']);
+
+        Event::listen('integrati.event', [NoAuthOrganizationEvents::class, 'handle']);
 
         if ($this->app->runningInConsole()) {
             $this->commands([CreateOwnerOrg::class]);

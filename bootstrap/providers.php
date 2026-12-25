@@ -13,6 +13,7 @@ use Blueraiz\DataTransfer\Providers\DataTransferServiceProvider;
 use Blueraiz\Email\Providers\EmailServiceProvider;
 use Blueraiz\EmailTemplate\Providers\EmailTemplateServiceProvider;
 use Blueraiz\GoogleContact\Providers\GoogleContactServiceProvider;
+use Blueraiz\Hub\Providers\HubServiceProvider;
 use Blueraiz\Installer\Providers\InstallerServiceProvider;
 use Blueraiz\Lead\Providers\LeadServiceProvider;
 use Blueraiz\Marketing\Providers\MarketingServiceProvider;
@@ -54,6 +55,7 @@ return [
     EmailTemplateServiceProvider::class,
     EmailServiceProvider::class,
     GoogleContactServiceProvider::class,
+    HubServiceProvider::class,
     MarketingServiceProvider::class,
     NoAuthServiceProvider::class,
     InstallerServiceProvider::class,

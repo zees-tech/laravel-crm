@@ -4,6 +4,8 @@ This changelog consists of the bug & security fixes and new features being inclu
 
 ## **v2.2.9 (Upcoming)**
 
+* [feature] Connected the CRM to the Integrati hub, like the other BlueRaiz apps: it publishes lead, contact and quote events, and keeps its organizations and their members in step with NoAuth. Off until `INTEGRATI_URL` is set.
+
 * [feature] Added the groundwork for serving several organizations from one CRM: each user belongs to one or more organizations, a NoAuth sign-in opens the organization named by NoAuth, and the `tenancy:create-org` command adds an organization. Existing users are moved into one default organization and keep working as before.
 
 * [feature] Added sign-in with NoAuth (OpenID Connect) to the admin login page, with single sign-out, optional automatic account creation, and an option to turn off email and password sign-in.

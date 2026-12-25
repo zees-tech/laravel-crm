@@ -19,11 +19,12 @@ It is built on an open-source, MIT-licensed CRM by Webkul. See [Credits](#credit
 2. [Installation](#installation)
 3. [Configuration](#configuration)
 4. [Sign in with NoAuth](#sign-in-with-noauth)
-5. [Development](#development)
-6. [Upgrading an existing installation](#upgrading-an-existing-installation)
-7. [Credits](#credits)
-8. [License](#license)
-9. [Security vulnerabilities](#security-vulnerabilities)
+5. [Integrati hub](#integrati-hub)
+6. [Development](#development)
+7. [Upgrading an existing installation](#upgrading-an-existing-installation)
+8. [Credits](#credits)
+9. [License](#license)
+10. [Security vulnerabilities](#security-vulnerabilities)
 
 ## Requirements
 
@@ -88,6 +89,40 @@ sign-in links the two accounts by NoAuth's user ID, so later email changes don't
 Signing out of NoAuth or of another app ends the CRM session through the backchannel logout
 URI. This needs a session driver the server can delete from: `file`, `database` or `redis`,
 not `cookie`.
+
+## Integrati hub
+
+The CRM connects to Integrati, the hub the BlueRaiz apps talk through, like the other apps. It
+publishes its events, and receives NoAuth's organization events. Nothing happens while
+`INTEGRATI_URL` is empty.
+
+1. In NoAuth, turn on **Service access** for the CRM's OIDC client. The CRM uses that same client
+   (`NOAUTH_CLIENT_ID`, `NOAUTH_CLIENT_SECRET`) for the hub; there are no separate credentials.
+2. Set `INTEGRATI_URL`, run `php artisan migrate`, then `php artisan integrati:push`. This sends
+   the CRM's manifest: what it publishes and what it subscribes to.
+3. In Integrati's portal, approve the CRM under **Waiting for approval**, then connect its entries
+   under **Connections**. The CRM fetches its webhook secrets from Integrati itself.
+4. Run the scheduler (`php artisan schedule:run` every minute). It sends the waiting events
+   (`integrati:relay`), and sends the manifest again every hour.
+
+**What it publishes**: `blueraiz.crm.{lead,person,company,quote}.{created,updated,deleted}.v1`,
+plus `blueraiz.crm.lead.won.v1` and `blueraiz.crm.lead.lost.v1`. A company is a contact
+organization. Each event carries `organizationId`, the NoAuth organization it belongs to. Events
+are written with the change and sent afterwards, so none is lost while the hub is down.
+
+**What it receives**, at `<INTEGRATI_PUBLIC_URL>/integrati/events`:
+- The CRM turned on for a NoAuth organization (app key `crm`) opens a CRM organization for it.
+  Turned off, suspended or deleted in NoAuth, the organization is closed (its records are kept).
+  Renamed or reactivated, it is renamed or opened again.
+- People joining or leaving the NoAuth organization join or leave it in the CRM, if they have a
+  CRM account.
+
+| Variable | Purpose |
+|----------|---------|
+| `INTEGRATI_AUTHORITY` | NoAuth's issuer, for the hub token. Default: `NOAUTH_INTERNAL_ISSUER`, else `NOAUTH_ISSUER`. Or set `INTEGRATI_TOKEN_ENDPOINT`. |
+| `INTEGRATI_AUDIENCE` | The audience the hub expects. Default: `INTEGRATI_URL`. |
+| `INTEGRATI_APP_KEY`, `INTEGRATI_APP_NAME` | The CRM's key and name in the hub (`crm`, `BlueRaiz CRM`). |
+| `INTEGRATI_PUBLIC_URL` | The CRM's address as the hub sees it, for deliveries. Default: `APP_URL`. |
 
 ## Development
 
